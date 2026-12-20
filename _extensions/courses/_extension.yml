@@ -1,8 +1,43 @@
 title: courses
 author: Boyko Amarov
-version: 1.0.0
+version: 1.1.0
 quarto-required: ">=1.4.0"
 contributes:
+  # Shared settings of the course books: `project: type: courses` in _quarto.yml.
+  # The project provides title, author, chapters and anything course-specific.
+  project:
+    project:
+      type: book
+      output-dir: _site
+    book:
+      date: last-modified
+      cookie-consent:
+        type: express
+        style: simple
+        palette: light
+      sidebar:
+        collapse-level: 1
+    bibliography: references.bib
+    # Videos have their own counter: `::: {#video-id title="..."}`, cited as @video-id.
+    crossref:
+      custom:
+        - kind: float
+          key: video
+          reference-prefix: Video
+    # cfvideo must be installed too (quarto-extensions.txt).
+    filters:
+      - cfvideo
+      - courses
+    videos-url: "https://manim-videos.manim-videos.workers.dev/videos/{id}.mp4"
+    editor: visual
+    execute:
+      enabled: true
+    format:
+      html:
+        theme: cosmo
+        html-math-method: katex
+        code-fold: true
+        code-summary: "Show code"
   filters:
     - at: pre-ast
       path: notes.lua

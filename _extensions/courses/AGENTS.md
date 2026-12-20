@@ -1,7 +1,10 @@
 # Agent guide: courses extension
 
-Quarto extension with the filters for course books. All filters run at `pre-ast` and are enabled by
-`filters: - courses` in `_quarto.yml`. The stylesheet `courses.css` is attached by `boxes.lua`.
+Quarto extension with the filters and shared settings for course books. All filters run at `pre-ast`.
+Courses use `project: type: courses` in `_quarto.yml` (shared settings in `_extension.yml` under
+`contributes.project`), or only `filters: - courses`.
+Change shared settings in `_extension.yml`, not in each course; course-specific values (title, chapters,
+poster, analytics) stay in the course. The stylesheet `courses.css` is attached by `boxes.lua`.
 
 ## Boxes
 

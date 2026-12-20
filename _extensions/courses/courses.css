@@ -1,3 +1,10 @@
+/* Scale wide code-cell figures down to the text column instead of cutting them off */
+img.figure-img {
+  max-width: 100%;
+  height: auto;
+}
+
+
 /* Collapsible video callouts: custom play-button icon */
 .callout.video .callout-icon::before,
 .callout.callout-style-default.video .callout-icon::before,
