@@ -1,6 +1,6 @@
 title: courses
 author: Boyko Amarov
-version: 1.1.1
+version: 1.2.0
 quarto-required: ">=1.4.0"
 contributes:
   # Shared settings of the course books: `project: type: courses` in _quarto.yml.
@@ -11,10 +11,6 @@ contributes:
       output-dir: _site
     book:
       date: last-modified
-      cookie-consent:
-        type: express
-        style: simple
-        palette: light
       sidebar:
         collapse-level: 1
     bibliography: references.bib
