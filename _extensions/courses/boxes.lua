@@ -22,7 +22,7 @@ function Meta(meta)
   if quarto.doc.is_format("html") then
     quarto.doc.add_html_dependency({
       name = "courses",
-      version = "1.0.0",
+      version = "1.1.1",
       stylesheets = { "courses.css" },
     })
   end
