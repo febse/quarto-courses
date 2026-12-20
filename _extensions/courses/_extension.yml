@@ -1,6 +1,6 @@
 title: courses
 author: Boyko Amarov
-version: 1.2.0
+version: 1.2.1
 quarto-required: ">=1.4.0"
 contributes:
   # Shared settings of the course books: `project: type: courses` in _quarto.yml.
@@ -26,8 +26,6 @@ contributes:
       - courses
     videos-url: "https://manim-videos.manim-videos.workers.dev/videos/{id}.mp4"
     editor: visual
-    execute:
-      enabled: true
     format:
       html:
         theme: cosmo

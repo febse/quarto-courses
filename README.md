@@ -28,7 +28,7 @@ videos-poster-default: posters/default.svg
 The project type is a book with the settings shared by the courses: theme, math, code folding, sidebar,
 bibliography `references.bib`, the video counter (`crossref`), the filters of this extension and
 `cfvideo`, and `videos-url`. Anything in the course's `_quarto.yml` is merged over them.
-Cookie consent and analytics are course-specific and are not part of it.
+Cookie consent, analytics and `execute` (whether notebooks are re-run) are course-specific and are not part of it.
 
 Without the project type, enable only the filters with `filters: - courses` and add the `crossref` entry yourself.
 
