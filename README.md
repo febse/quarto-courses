@@ -5,7 +5,7 @@ Quarto filters for course books: author notes, video boxes, rigor and history bo
 ## Install
 
 ```bash
-quarto add boyko/quarto-courses
+quarto add febse/quarto-courses
 ```
 
 Enable it in `_quarto.yml`:
